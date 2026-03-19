@@ -6,7 +6,7 @@ AI를 활용하여 사용자의 목표에 맞는 맞춤형 계획을 생성해�
 ---
 
 ## 🔗 배포 링크
-https://your-vercel-link.vercel.app
+https://planner-rose-nine.vercel.app/
 
 ---
 
